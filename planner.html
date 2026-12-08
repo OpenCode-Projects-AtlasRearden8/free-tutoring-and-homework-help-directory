@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Printable Study-Session Planner</title>
+<meta name="description" content="A free, printable study-session planner for one short, realistic learning session at home or in a library.">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="index.html">Free Learning Directory</a>
+  <nav aria-label="Main navigation">
+    <a href="index.html">Directory</a>
+    <a href="resources.md">Markdown list</a>
+    <a href="safety.html">Online safety</a>
+    <a href="docs/study-session-planner-guide.md">Planner guide</a>
+    <a href="README.md">About</a>
+  </nav>
+</header>
+<main id="main">
+  <div class="page-header">
+    <p class="eyebrow">One page · One session</p>
+    <h1>Study-session planner</h1>
+    <p>Pick one thing you want to understand better, set a timer for a short block, and stop while you still have energy. This planner works for a child, a teen, or an adult learner. Print it, fill it in by hand, or type in the boxes and then print.</p>
+    <div class="print-actions">
+      <button type="button" onclick="window.print()">Print this planner</button>
+      <a class="button secondary" href="docs/study-session-planner-guide.md">How to use it</a>
+    </div>
+  </div>
+
+  <form class="sheet" id="planner" aria-labelledby="planner-title">
+    <h2 id="planner-title">Plan one small session</h2>
+
+    <div class="field-grid">
+      <div class="field">
+        <label for="date">Date</label>
+        <input id="date" name="date" type="date">
+      </div>
+      <div class="field">
+        <label for="learner">Learner or group <span class="field-hint">First name or nickname</span></label>
+        <input id="learner" name="learner" type="text">
+      </div>
+      <div class="field">
+        <label for="subject">Subject or skill <span class="field-hint">Fractions, reading, GED math</span></label>
+        <input id="subject" name="subject" type="text">
+      </div>
+      <div class="field">
+        <label for="time">Time available <span class="field-hint">20 minutes, 45 minutes</span></label>
+        <input id="time" name="time" type="text">
+      </div>
+    </div>
+
+    <div class="field" style="margin-top: 0.9rem;">
+      <label for="goal">One goal for today (small enough to finish)</label>
+      <textarea id="goal" name="goal"></textarea>
+      <p class="field-hint">For example: Solve three fraction problems with different denominators and explain the steps out loud.</p>
+    </div>
+
+    <h2>Before you start</h2>
+    <ul class="checklist">
+      <li><input type="checkbox" id="ready-water"><label for="ready-water">Water, snack, and a bathroom break are handled.</label></li>
+      <li><input type="checkbox" id="ready-materials"><label for="ready-materials">Paper, pencil, and any website or book are ready.</label></li>
+      <li><input type="checkbox" id="ready-phone"><label for="ready-phone">Phone is on silent or in another room, unless it is the learning device.</label></li>
+      <li><input type="checkbox" id="ready-help"><label for="ready-help">I know who to ask if I get stuck for more than five minutes.</label></li>
+    </ul>
+
+    <h2>Warm-up (5 minutes)</h2>
+    <p>Start with something easy enough to build momentum. Review yesterday's work, read one short paragraph, or do three quick facts.</p>
+    <div class="lines">
+      <div class="line"><span class="line-label">Warm-up:</span><input id="warmup" name="warmup" type="text" aria-label="Warm-up activity"></div>
+      <div class="line"><span class="line-label">How it went:</span><input id="warmup-result" name="warmup-result" type="text" aria-label="How the warm-up went"></div>
+    </div>
+
+    <h2>Focus blocks</h2>
+    <p>Use one to three short blocks. A block can be 10, 15, or 25 minutes. Write what you will actually do, not a vague subject name.</p>
+    <table class="block-table">
+      <thead>
+        <tr>
+          <th scope="col">Block</th>
+          <th scope="col">Start</th>
+          <th scope="col">End</th>
+          <th scope="col">What I will do</th>
+          <th scope="col">How I will know it worked</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">1</th>
+          <td><input type="time" aria-label="Block 1 start time"></td>
+          <td><input type="time" aria-label="Block 1 end time"></td>
+          <td><input type="text" aria-label="Block 1 activity"></td>
+          <td><input type="text" aria-label="Block 1 success check"></td>
+        </tr>
+        <tr>
+          <th scope="row">2</th>
+          <td><input type="time" aria-label="Block 2 start time"></td>
+          <td><input type="time" aria-label="Block 2 end time"></td>
+          <td><input type="text" aria-label="Block 2 activity"></td>
+          <td><input type="text" aria-label="Block 2 success check"></td>
+        </tr>
+        <tr>
+          <th scope="row">3</th>
+          <td><input type="time" aria-label="Block 3 start time"></td>
+          <td><input type="time" aria-label="Block 3 end time"></td>
+          <td><input type="text" aria-label="Block 3 activity"></td>
+          <td><input type="text" aria-label="Block 3 success check"></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h2>Break plan</h2>
+    <div class="field-grid">
+      <div class="field">
+        <label for="break-when">Break after <span class="field-hint">Block 1, 25 minutes</span></label>
+        <input id="break-when" name="break-when" type="text">
+      </div>
+      <div class="field">
+        <label for="break-what">Break activity <span class="field-hint">Stand up, water, stretch, look outside</span></label>
+        <input id="break-what" name="break-what" type="text">
+      </div>
+    </div>
+    <p class="tip"><strong>Low-energy day?</strong> Do one 10-minute block and stop. A tiny session you finish is better than a perfect plan you abandon.</p>
+
+    <h2>Check understanding</h2>
+    <div class="lines">
+      <div class="line"><span class="line-label">Explain it in my own words:</span><input id="explain" name="explain" type="text" aria-label="Explain the idea in your own words"></div>
+      <div class="line"><span class="line-label">One problem I can now do:</span><input id="problem" name="problem" type="text" aria-label="One problem you can now do"></div>
+      <div class="line"><span class="line-label">One question I still have:</span><input id="question" name="question" type="text" aria-label="One question you still have"></div>
+    </div>
+
+    <h2>Next steps</h2>
+    <div class="lines">
+      <div class="line"><span class="line-label">Review next time:</span><input id="review" name="review" type="text" aria-label="What to review next time"></div>
+      <div class="line"><span class="line-label">Ask for help from:</span><input id="help-from" name="help-from" type="text" aria-label="Who to ask for help"></div>
+      <div class="line"><span class="line-label">Next session date:</span><input id="next-date" name="next-date" type="date" aria-label="Next session date"></div>
+    </div>
+
+    <h2>After the session</h2>
+    <div class="field-grid">
+      <div class="field">
+        <label for="win">One thing that went well</label>
+        <textarea id="win" name="win"></textarea>
+      </div>
+      <div class="field">
+        <label for="stuck">Where I got stuck</label>
+        <textarea id="stuck" name="stuck"></textarea>
+      </div>
+      <div class="field">
+        <label for="energy">Energy after (1 low, 5 good)</label>
+        <input id="energy" name="energy" type="number" min="1" max="5" inputmode="numeric">
+      </div>
+    </div>
+
+    <p class="tip" style="margin-top: 1.25rem;"><strong>Keep it honest.</strong> If the plan did not fit, write down why. The next plan should be smaller, not stricter.</p>
+
+    <div class="print-actions no-print">
+      <button type="button" onclick="window.print()">Print this planner</button>
+      <button type="reset" class="clear">Clear the form</button>
+      <a class="button secondary" href="index.html">Back to the directory</a>
+    </div>
+  </form>
+
+  <div class="doc-links">
+    <p>New to study planning? Read <a href="docs/study-session-planner-guide.md">how to use this planner</a>, including a 20-minute example and a low-energy version. If your session is online, use the <a href="safety.html">online tutoring safety checklist</a> first.</p>
+  </div>
+</main>
+<footer class="site-footer">
+  <p>Maintained by Asdale Dynamics, LLC. Free to print and share under the <a href="LICENSE">MIT License</a>. This planner is general education support, not medical advice.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "free-tutoring-homework-help-directory",
+  "version": "1.0.0",
+  "description": "A plain-English directory of free tutoring, homework help, literacy, and test-prep resources for families and adult learners.",
+  "license": "MIT",
+  "author": "Asdale Dynamics, LLC",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node scripts/build.js",
+    "test": "node --test",
+    "verify-links": "node scripts/verify-links.js",
+    "check": "npm test && npm run verify-links -- --offline"
+  }
+}
